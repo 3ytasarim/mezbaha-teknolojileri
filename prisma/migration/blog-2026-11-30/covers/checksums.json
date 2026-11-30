@@ -1,0 +1,14 @@
+{
+  "blog-01.jpg": {
+    "sha256": "d30aa6b42044e07385c6d31be30e19cbbd1e73aa8eedb51042dc3ae77172080f",
+    "sameAsZip": true
+  },
+  "blog-02.jpg": {
+    "sha256": "08e1e9442450d7febc0520ae19f1d3ee0fc4c8b62d75ebd3c3c3479468efd37b",
+    "sameAsZip": true
+  },
+  "blog-03.jpg": {
+    "sha256": "f4daea889d22d7b42a2dc867c606028bf91f199a5ab7d1bd5ab82a11345cc781",
+    "sameAsZip": true
+  }
+}
