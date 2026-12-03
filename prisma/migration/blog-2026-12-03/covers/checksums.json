@@ -1,0 +1,14 @@
+{
+  "01.webp": {
+    "sha256": "458149cd3c7c4eac02cab9c44d849e0ca10c904bbcfc8b64b591d90d67bb5375",
+    "sameAsZip": true
+  },
+  "02.webp": {
+    "sha256": "d7c50803b9fdacc53fd9db425f6df8e1af9f24bd06c5d75b641a3a443fd5c582",
+    "sameAsZip": true
+  },
+  "03.webp": {
+    "sha256": "b4072ba65f9a8c359e59f63df4dce69e969c46cb263559059e7633aceee20f38",
+    "sameAsZip": true
+  }
+}
